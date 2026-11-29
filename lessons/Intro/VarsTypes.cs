@@ -2,7 +2,7 @@ using System;                      // using - using namespace
 using System.Collections.Generic;  // не як include
 using System.Text;
 
-namespace C_Sharp_P58.Intro        // namespace може вкладатись (через ".")
+namespace C_Sharp_P58.lessons.Intro       // namespace може вкладатись (через ".")
 {                                  // традиційно - за іменем директорії
     // документуючий коментар - починається "///"
     /// <summary>
@@ -44,10 +44,29 @@ namespace C_Sharp_P58.Intro        // namespace може вкладатись (�
             object obj5;
             obj1 = new object();
             obj2 = obj1;
-
+            
             // Тим не менш, обидві групи типів походять від єдиного нащадка Object,
             // що призводить до того, що вони мають певний перелік спільних методів
             // зокрема, ToString(), який відповідає за рядкове подання об'єкту
+
+            double d = Convert.ToDouble(x);
+            string str = "Hello ";
+            byte b = 10;
+            short s = 100;
+            long lng;
+            char c = 'a';
+
+            Console.Write("Name: ");
+            String line = Console.ReadLine()!;
+            
+            Console.Write("Age: ");
+            line = Console.ReadLine()!;
+            b = Convert.ToByte(line);
+            Console.WriteLine("Your age " + b);
+
+            if (b <= 10)  Console.WriteLine("Child");
+            else if (b <= 19) Console.WriteLine("Teenager");
+            else Console.WriteLine("Adult");
         }
     }
 }

@@ -1,3 +1,4 @@
+
 using System.Text;
 
 namespace C_Sharp_P58            // простори імен групують класи
@@ -10,13 +11,23 @@ namespace C_Sharp_P58            // простори імен групують �
             Console.InputEncoding  = Encoding.UTF8;
 
             Console.WriteLine("Платформа Microsoft .NET та мова програмування C#");
-            
-            new Intro.VarsTypes().Run();  // видаляти об'єкти немає потреби,
+
+            // new Intro.VarsTypes().Run();  // видаляти об'єкти немає потреби,
             // за це відповідає окремий модуль платформи - GC Garbage Collector
+            // new Intro.Arrays().Run();
+            // new Intro.Strings().Run();
+            // new Types.Classes().Demo();
+            //new Types.Pract1().Start();
+            // Console.WriteLine("parameters: ");
+            // foreach(String arg in args)
+            // {
+            //     Console.Write(args);
+            // }
+            new Intro.Exceptions().Run();
         }
     }
 }
-/*
+/* 
 Платформа Microsoft .NET та мова програмування C#
 C# (C-Sharp) - мова 4 покоління (4GL), що базується на платформі .NET
 Загальна ідея:
