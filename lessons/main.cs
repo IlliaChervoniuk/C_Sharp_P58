@@ -28,7 +28,8 @@ namespace C_Sharp_P58            // простори імен групують �
             //new Types.Structures().Run();
             //new Types.Pract3().Run();
             //new Types.Operators().Run();
-            new Types.Pract4().Run();
+            //new Types.Pract4().Run();
+            new OOP.Inheritance().Run();
         }
     }
 }
