@@ -14,6 +14,22 @@ namespace C_Sharp_P58.Generics
             Console.WriteLine(FirstG<int>(10,20));
             Console.WriteLine(MaxG<int>(2, 12, 1));
             Console.WriteLine(Min<int>(2, 12, 1));
+            Console.WriteLine(Sum<int>(2, 12, 1));
+            Console.WriteLine("--------------------------");
+            Stack<int> stack = new();
+            stack.Push(10);
+            stack.Push(20);
+            stack.Push(30);
+            try { while(true) Console.WriteLine(stack.Pop()); }
+            catch{ Console.WriteLine("---END---");}
+            Console.WriteLine("--------------------------");
+            Queue<int> queue = new();
+            queue.Enqueue(10);
+            queue.Enqueue(20);
+            queue.Enqueue(30);
+            try { while(true) Console.WriteLine(queue.Dequeue()); }
+            catch{ Console.WriteLine("---END---");}
+
 
         }
         
@@ -59,7 +75,16 @@ namespace C_Sharp_P58.Generics
 
             return min;
         }
-        
+        public T Sum<T>(params T[] args) 
+        {
+            dynamic s = (dynamic)args[0]!;
+            foreach (T x in args.Skip(1))
+            {
+                s += (dynamic)x!;
+            }
+
+            return s;
+        }
     }
 }
 
